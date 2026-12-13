@@ -1,5 +1,55 @@
 {
   "directory": "Websitewire Global Adult Platform Directory",
   "version": 1,
-  "platforms": []
+  "platforms": [
+    {
+      "slug": "onlyfans",
+      "name": "OnlyFans",
+      "url": "https://onlyfans.com/",
+      "category": "creator-subscription",
+      "countries": [],
+      "description": "A creator subscription platform where users can follow creators and access subscription-based content. This directory listing is informational and does not endorse individual creators or content.",
+      "age_policy": "The platform is intended for adults aged 18 and over. Users must also meet the applicable age requirements in their jurisdiction.",
+      "privacy_safety": "Review the platform's current terms and privacy information before registering. Subscription content may be copied or shared without permission; use caution with personal information.",
+      "payment_info": "Subscription-based services may involve recurring charges. Check the official platform for current prices, payment methods, renewal and cancellation terms.",
+      "sources": [
+        "https://onlyfans.com/terms",
+        "https://www.esafety.gov.au/key-topics/esafety-guide/onlyfans"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "slug": "fansly",
+      "name": "Fansly",
+      "url": "https://fansly.com/",
+      "category": "creator-subscription",
+      "countries": [],
+      "description": "A creator subscription platform with paid creator pages and membership features. This directory listing is informational and does not endorse individual creators or content.",
+      "age_policy": "The platform requires users to be at least 18 and the age of majority where they live. Creator identity and consent verification requirements apply.",
+      "privacy_safety": "Read the current terms and privacy policy before use. The platform prohibits illegal and non-consensual content; users should still protect personal information and account credentials.",
+      "payment_info": "Creator subscriptions and other paid features may be offered. Check the official platform for current prices, supported payment methods and cancellation terms.",
+      "sources": [
+        "https://fansly.com/tos",
+        "https://help.fansly.com/en/articles/12315241-getting-started-on-fansly",
+        "https://help.fansly.com/en/articles/11845000-global-age-verification-requirement"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "slug": "adultfriendfinder",
+      "name": "AdultFriendFinder",
+      "url": "https://www.adultfriendfinder.com/",
+      "category": "adult-dating",
+      "countries": [],
+      "description": "An adult-oriented dating and social networking service. Review its membership features and community rules before creating an account.",
+      "age_policy": "The service requires users to be at least 18 and to meet the age of majority or legal age of consent applicable in their jurisdiction.",
+      "privacy_safety": "Review privacy settings and verification guidance before interacting with other members. Do not share sensitive personal or financial information with strangers.",
+      "payment_info": "Some membership features may require payment. Check the official site for current plans, payment methods, automatic renewal and cancellation conditions.",
+      "sources": [
+        "https://www.adultfriendfinder.com/",
+        "https://help.adultfriendfinder.com/knowledgebase/age-verification/"
+      ],
+      "last_checked": "2026-12-13"
+    }
+  ]
 }

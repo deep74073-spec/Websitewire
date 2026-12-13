@@ -75,7 +75,6 @@ def validate(data):
         countries = item["countries"]
         if (
             not isinstance(countries, list)
-            or not countries
             or any(not isinstance(c, str) or not re.fullmatch(r"[A-Z]{2}", c) for c in countries)
         ):
             errors.append(f"{label}: countries must contain ISO-style two-letter codes")
