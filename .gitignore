@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.backup
+*.backup.*
+*.bak
+
+*.backup*
